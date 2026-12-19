@@ -1,14 +1,16 @@
 import { useState, type FormEvent } from 'react'
+import { useJoinWaitlist } from '@/hooks/useJoinWaitlist'
 import { useLang } from '@/i18n/lang'
 
-// The form only changes local state for now; slice 3 sends it to gabox-api.
 export function Waitlist() {
-  const { t } = useLang()
-  const [joined, setJoined] = useState(false)
+  const { lang, t } = useLang()
+  const [email, setEmail] = useState('')
+  const [website, setWebsite] = useState('')
+  const join = useJoinWaitlist()
 
-  function join(event: FormEvent) {
+  function submit(event: FormEvent) {
     event.preventDefault()
-    setJoined(true)
+    join.mutate({ email, lang, website: website || undefined })
   }
 
   return (
@@ -19,31 +21,57 @@ export function Waitlist() {
             {t.waitlist.title}
           </h2>
           <p className='text-muted m-0 max-w-[26em]'>{t.waitlist.lead}</p>
-          {joined ? (
+          {join.isSuccess ? (
             <p role='status' className='font-display text-ink m-0 text-2xl font-extrabold'>
               {t.waitlist.joined}
             </p>
           ) : (
-            <form onSubmit={join} className='flex flex-wrap items-end gap-3'>
-              <div className='flex flex-[1_1_260px] flex-col gap-1.5'>
-                <label htmlFor='email' className='text-[15px] font-semibold'>
-                  {t.waitlist.email}
-                </label>
-                <input
-                  id='email'
-                  type='email'
-                  required
-                  autoComplete='email'
-                  placeholder={t.waitlist.placeholder}
-                  className='border-chip bg-night text-ink placeholder:text-placeholder rounded-[14px] border-2 px-4 py-3 text-[17px]'
-                />
+            <form onSubmit={submit} className='flex flex-col gap-3'>
+              <div className='flex flex-wrap items-end gap-3'>
+                <div className='flex flex-[1_1_260px] flex-col gap-1.5'>
+                  <label htmlFor='email' className='text-[15px] font-semibold'>
+                    {t.waitlist.email}
+                  </label>
+                  <input
+                    id='email'
+                    type='email'
+                    required
+                    autoComplete='email'
+                    value={email}
+                    onChange={(event) => setEmail(event.target.value)}
+                    placeholder={t.waitlist.placeholder}
+                    aria-describedby='waitlist-feedback'
+                    className='border-chip bg-night text-ink placeholder:text-placeholder rounded-[14px] border-2 px-4 py-3 text-[17px]'
+                  />
+                </div>
+                {/* Honeypot: off screen and out of the tab order, so only a bot fills it in. */}
+                <div
+                  aria-hidden='true'
+                  className='absolute -left-[9999px] h-px w-px overflow-hidden'
+                >
+                  <label htmlFor='website'>{t.waitlist.honeypot}</label>
+                  <input
+                    id='website'
+                    name='website'
+                    type='text'
+                    tabIndex={-1}
+                    autoComplete='off'
+                    value={website}
+                    onChange={(event) => setWebsite(event.target.value)}
+                  />
+                </div>
+                <button
+                  type='submit'
+                  disabled={join.isPending}
+                  className='bg-strawberry text-night hover:bg-strawberry-soft min-h-[52px] cursor-pointer rounded-full border-0 px-7 py-3.5 font-semibold disabled:cursor-wait disabled:opacity-70'
+                >
+                  {join.isPending ? t.waitlist.sending : t.waitlist.submit}
+                </button>
               </div>
-              <button
-                type='submit'
-                className='bg-strawberry text-night hover:bg-strawberry-soft min-h-[52px] cursor-pointer rounded-full border-0 px-7 py-3.5 font-semibold'
-              >
-                {t.waitlist.submit}
-              </button>
+              <div id='waitlist-feedback' aria-live='polite' className='text-[15px]'>
+                {join.isPending && join.slow && <p className='text-muted m-0'>{t.waitlist.slow}</p>}
+                {join.isError && <p className='text-strawberry m-0'>{t.waitlist.error}</p>}
+              </div>
             </form>
           )}
         </div>

@@ -209,6 +209,10 @@ export const es: Dict = {
     placeholder: 'tu@ejemplo.com',
     submit: 'Únete a la lista',
     joined: 'Ya estás en la lista. Le encantará conocerte, ¿eh?',
+    sending: 'Uniéndote…',
+    slow: 'El servidor está despertando. El primer registro puede tardar hasta un minuto.',
+    error: 'No pudimos agregarte a la lista. Revisa tu conexión e inténtalo de nuevo.',
+    honeypot: 'Deja esto vacío',
   },
   faq: {
     title: 'Preguntas',
