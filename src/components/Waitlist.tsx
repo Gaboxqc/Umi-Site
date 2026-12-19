@@ -1,0 +1,71 @@
+import { useState, type FormEvent } from 'react'
+import { useLang } from '@/i18n/lang'
+
+// The form only changes local state for now; slice 3 sends it to gabox-api.
+export function Waitlist() {
+  const { t } = useLang()
+  const [joined, setJoined] = useState(false)
+
+  function join(event: FormEvent) {
+    event.preventDefault()
+    setJoined(true)
+  }
+
+  return (
+    <section id='waitlist' className='bg-band px-5 py-24 sm:px-8'>
+      <div className='mx-auto flex max-w-[1200px] flex-wrap gap-14'>
+        <div className='flex min-w-0 flex-[1_1_420px] flex-col gap-5'>
+          <h2 className='font-display m-0 text-[34px] leading-[1.1] font-extrabold tracking-[-0.8px] sm:text-[44px]'>
+            {t.waitlist.title}
+          </h2>
+          <p className='text-muted m-0 max-w-[26em]'>{t.waitlist.lead}</p>
+          {joined ? (
+            <p role='status' className='font-display text-ink m-0 text-2xl font-extrabold'>
+              {t.waitlist.joined}
+            </p>
+          ) : (
+            <form onSubmit={join} className='flex flex-wrap items-end gap-3'>
+              <div className='flex flex-[1_1_260px] flex-col gap-1.5'>
+                <label htmlFor='email' className='text-[15px] font-semibold'>
+                  {t.waitlist.email}
+                </label>
+                <input
+                  id='email'
+                  type='email'
+                  required
+                  autoComplete='email'
+                  placeholder={t.waitlist.placeholder}
+                  className='border-chip bg-night text-ink placeholder:text-placeholder rounded-[14px] border-2 px-4 py-3 text-[17px]'
+                />
+              </div>
+              <button
+                type='submit'
+                className='bg-strawberry text-night hover:bg-strawberry-soft min-h-[52px] cursor-pointer rounded-full border-0 px-7 py-3.5 font-semibold'
+              >
+                {t.waitlist.submit}
+              </button>
+            </form>
+          )}
+        </div>
+
+        <div className='flex min-w-0 flex-[1_1_420px] flex-col gap-1'>
+          <h3 className='font-display m-0 mb-2 text-[22px] font-extrabold'>{t.faq.title}</h3>
+          {t.faq.items.map((item, i) => (
+            <details
+              key={item.q}
+              className={`border-line border-t-2 py-3.5 ${i === t.faq.items.length - 1 ? 'border-b-2' : ''}`}
+            >
+              <summary className='flex min-h-7 justify-between gap-4 font-semibold'>
+                {item.q}
+                <span aria-hidden='true' className='plus text-strawberry text-2xl leading-none'>
+                  +
+                </span>
+              </summary>
+              <p className='text-muted mt-2.5 mb-0'>{item.a}</p>
+            </details>
+          ))}
+        </div>
+      </div>
+    </section>
+  )
+}
