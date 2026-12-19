@@ -13,7 +13,8 @@ join a waitlist for Umi or ask for a quote for their own made-to-order companion
 
 1. **Page sections:** header, hero with the animated stand-in character and
    clickable command demos, what she does, how it works (live trace: heard / did /
-   said), custom companion band, open source, pricing, waitlist form, FAQ, footer.
+   said), custom companion band, open source, pricing, quote form (`#quote`, where
+   "Ask for a quote" leads), waitlist form, FAQ, footer.
 2. **Two languages:** English and Spanish, switchable from the header. The first
    visit follows the browser language (Spanish if it starts with `es`, else
    English); the choice is remembered in `localStorage`.
