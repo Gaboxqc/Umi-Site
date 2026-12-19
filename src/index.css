@@ -1,0 +1,25 @@
+@import 'tailwindcss';
+
+/* Design tokens from the approved landing page design. */
+@theme {
+  --color-night: #15122b;
+  --color-night-deep: #0d0b1e;
+  --color-band: #1c1838;
+  --color-panel: #201c3d;
+  --color-line: #3a3468;
+  --color-ink: #eeebfa;
+  --color-muted: #b8b2da;
+  --color-lilac: #cfc6f5;
+  --color-strawberry: #ff7a90;
+  --color-logo: #a98bff;
+
+  --font-display: 'M PLUS Rounded 1c', system-ui, sans-serif;
+  --font-sans: 'Instrument Sans', system-ui, sans-serif;
+}
+
+body {
+  margin: 0;
+  background: var(--color-night);
+  color: var(--color-ink);
+  font-family: var(--font-sans);
+}
