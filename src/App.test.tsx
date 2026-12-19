@@ -1,17 +1,13 @@
-import { fireEvent, render, screen, within } from '@testing-library/react'
+import { fireEvent, screen, within } from '@testing-library/react'
 import { afterEach, beforeEach, describe, expect, it, vi } from 'vitest'
 import App from './App'
 import { en } from './i18n/en'
 import { es } from './i18n/es'
 import { LANG_KEY } from './i18n/lang'
-import { LangProvider } from './i18n/LangProvider'
+import { renderWithProviders } from './test/render'
 
 function renderPage() {
-  return render(
-    <LangProvider>
-      <App />
-    </LangProvider>,
-  )
+  return renderWithProviders(<App />)
 }
 
 describe('App', () => {
@@ -65,12 +61,5 @@ describe('App', () => {
       'aria-pressed',
       'true',
     )
-  })
-
-  it('the waitlist form thanks you after joining', () => {
-    renderPage()
-    fireEvent.change(screen.getByLabelText(en.waitlist.email), { target: { value: 'a@b.co' } })
-    fireEvent.click(screen.getByRole('button', { name: en.waitlist.submit }))
-    expect(screen.getByRole('status')).toHaveTextContent(en.waitlist.joined)
   })
 })

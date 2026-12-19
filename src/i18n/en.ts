@@ -206,6 +206,10 @@ export const en = {
     placeholder: 'you@example.com',
     submit: 'Join the waitlist',
     joined: "You're on the list. She'll be happy to meet you, ne~",
+    sending: 'Joining…',
+    slow: 'The server is waking up. The first signup can take up to a minute.',
+    error: "We couldn't add you to the list. Check your connection and try again.",
+    honeypot: 'Leave this empty',
   },
   faq: {
     title: 'Questions',

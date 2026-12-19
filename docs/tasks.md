@@ -6,12 +6,12 @@ need a gabox-api PR first.
 - [x] **1. Repo setup.** Vite + React + TS, Tailwind v4 tokens, TanStack Query,
       ESLint, Prettier, Vitest, CI, AGENTS.md, README, these docs.
       _Done when:_ format:check, lint, test and build pass locally and in CI.
-- [ ] **2. Static page, EN + ES.** Every section of the mockup as components, all
+- [x] **2. Static page, EN + ES.** Every section of the mockup as components, all
       text from the two dictionaries, language switch, self-hosted fonts, mobile
       layout, keyboard focus, reduced motion.
       _Done when:_ both languages render every section; tests check the switch and
       that `es` has every key of `en`; Gabox checks it in the browser.
-- [ ] **3. Waitlist end to end.** gabox-api PR (model, migration, schemas, POST
+- [x] **3. Waitlist end to end.** gabox-api PR (model, migration, schemas, POST
       and admin GET, tests), then umi-site PR (types, service, hook, form states).
       _Done when:_ a signup from local umi-site lands in local gabox-api and shows in
       the admin GET.
