@@ -3,7 +3,7 @@
 One slice per PR. Tick a slice only when its "Done when" passes. Slices 3 and 4
 need a gabox-api PR first.
 
-- [ ] **1. Repo setup.** Vite + React + TS, Tailwind v4 tokens, TanStack Query,
+- [x] **1. Repo setup.** Vite + React + TS, Tailwind v4 tokens, TanStack Query,
       ESLint, Prettier, Vitest, CI, AGENTS.md, README, these docs.
       _Done when:_ format:check, lint, test and build pass locally and in CI.
 - [ ] **2. Static page, EN + ES.** Every section of the mockup as components, all
