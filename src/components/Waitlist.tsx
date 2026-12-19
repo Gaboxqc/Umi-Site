@@ -1,6 +1,7 @@
 import { useState, type FormEvent } from 'react'
 import { useJoinWaitlist } from '@/hooks/useJoinWaitlist'
 import { useLang } from '@/i18n/lang'
+import { Honeypot } from './Honeypot'
 
 export function Waitlist() {
   const { lang, t } = useLang()
@@ -44,22 +45,7 @@ export function Waitlist() {
                     className='border-chip bg-night text-ink placeholder:text-placeholder rounded-[14px] border-2 px-4 py-3 text-[17px]'
                   />
                 </div>
-                {/* Honeypot: off screen and out of the tab order, so only a bot fills it in. */}
-                <div
-                  aria-hidden='true'
-                  className='absolute -left-[9999px] h-px w-px overflow-hidden'
-                >
-                  <label htmlFor='website'>{t.waitlist.honeypot}</label>
-                  <input
-                    id='website'
-                    name='website'
-                    type='text'
-                    tabIndex={-1}
-                    autoComplete='off'
-                    value={website}
-                    onChange={(event) => setWebsite(event.target.value)}
-                  />
-                </div>
+                <Honeypot id='website' value={website} onChange={setWebsite} />
                 <button
                   type='submit'
                   disabled={join.isPending}

@@ -25,6 +25,7 @@ describe('App', () => {
       en.custom.title,
       en.openSource.title,
       en.pricing.title,
+      en.quote.title,
       en.waitlist.title,
     ]) {
       expect(screen.getByRole('heading', { level: 2, name: title })).toBeInTheDocument()

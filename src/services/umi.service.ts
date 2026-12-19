@@ -1,7 +1,11 @@
 import { api } from '@/lib/api'
-import type { UmiWaitlistCreate } from '@/types/umi'
+import type { UmiQuoteCreate, UmiWaitlistCreate } from '@/types/umi'
 
-// Always an empty 201 on success, whether the address is new or not.
+// Both answer an empty 201 on success.
 export async function joinWaitlist(payload: UmiWaitlistCreate): Promise<void> {
   await api.post('/umi/waitlist', payload)
+}
+
+export async function requestQuote(payload: UmiQuoteCreate): Promise<void> {
+  await api.post('/umi/quotes', payload)
 }
