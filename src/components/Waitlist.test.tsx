@@ -1,6 +1,6 @@
 import { act, fireEvent, screen, waitFor } from '@testing-library/react'
 import { afterEach, beforeEach, describe, expect, it, vi } from 'vitest'
-import { SLOW_MS } from '@/hooks/useJoinWaitlist'
+import { SLOW_MS } from '@/hooks/useSlow'
 import { en } from '@/i18n/en'
 import { es } from '@/i18n/es'
 import { LANG_KEY } from '@/i18n/lang'

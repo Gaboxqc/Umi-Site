@@ -7,6 +7,7 @@ import { Hero } from '@/components/Hero'
 import { HowItWorks } from '@/components/HowItWorks'
 import { OpenSource } from '@/components/OpenSource'
 import { Pricing } from '@/components/Pricing'
+import { Quote } from '@/components/Quote'
 import { Waitlist } from '@/components/Waitlist'
 
 // How long her mouth moves after a demo line is picked.
@@ -36,6 +37,7 @@ export default function App() {
         <CustomBand />
         <OpenSource />
         <Pricing />
+        <Quote />
         <Waitlist />
       </main>
       <Footer />

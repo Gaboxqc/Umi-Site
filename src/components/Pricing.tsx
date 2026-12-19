@@ -41,7 +41,7 @@ export function Pricing() {
               ))}
             </ul>
             <a
-              href='#waitlist'
+              href='#quote'
               className='bg-night text-ink hover:bg-panel mt-auto self-start rounded-full px-[26px] py-3.5 font-semibold no-underline'
             >
               {custom.cta}

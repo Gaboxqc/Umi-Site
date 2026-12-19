@@ -15,7 +15,7 @@ need a gabox-api PR first.
       and admin GET, tests), then umi-site PR (types, service, hook, form states).
       _Done when:_ a signup from local umi-site lands in local gabox-api and shows in
       the admin GET.
-- [ ] **4. Quotes end to end.** Same shape as slice 3.
+- [x] **4. Quotes end to end.** Same shape as slice 3.
 - [ ] **5. R2 assets.** Images and OG image under `umi/` on R2, loaded through
       `VITE_ASSETS_URL`.
 - [ ] **6. Deploy.** Migration on gabox-api's production database, gabox-api
