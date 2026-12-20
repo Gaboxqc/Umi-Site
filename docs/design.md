@@ -4,7 +4,7 @@
 
 ```
 browser ── umi-site (Vercel, static, base /umi/)
-   │            └─ assets ── Cloudflare R2 (cdn.gabrielmayorga.dev/umi/...)
+   │            └─ assets ── Cloudflare R2 (assets.gabrielmayorga.dev/umi/...)
    └─ POST /umi/waitlist, /umi/quotes ── gabox-api (api.gabrielmayorga.dev)
                                              └─ Neon PostgreSQL (umi_* tables)
 ```
@@ -44,7 +44,7 @@ CORS adds the umi-site Vercel origin; `https://gabrielmayorga.dev` and
 
 ## Env
 
-| Var               | Example                              | Public? |
-| ----------------- | ------------------------------------ | ------- |
-| `VITE_API_URL`    | `http://localhost:8000`              | yes     |
-| `VITE_ASSETS_URL` | `https://cdn.gabrielmayorga.dev/umi` | yes     |
+| Var               | Example                                 | Public? |
+| ----------------- | --------------------------------------- | ------- |
+| `VITE_API_URL`    | `http://localhost:8000`                 | yes     |
+| `VITE_ASSETS_URL` | `https://assets.gabrielmayorga.dev/umi` | yes     |

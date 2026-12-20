@@ -1,7 +1,7 @@
 # Files for Cloudflare R2
 
 Everything under `r2/umi/` is uploaded to the `gabox-media` bucket under the same
-key, and served from `https://cdn.gabrielmayorga.dev/umi/...` (`VITE_ASSETS_URL`).
+key, and served from `https://assets.gabrielmayorga.dev/umi/...` (`VITE_ASSETS_URL`).
 The site never uploads anything; this folder is the source of truth.
 
 | File            | Bucket key   | Used by                                    |
@@ -12,7 +12,7 @@ The site never uploads anything; this folder is the source of truth.
 
 Cloudflare dashboard → R2 → `gabox-media` → **Upload**, into the folder `umi`
 (create it the first time), and pick the file. Then check it opens:
-https://cdn.gabrielmayorga.dev/umi/og.png
+https://assets.gabrielmayorga.dev/umi/og.png
 
 Uploading a file with the same name replaces it. Link previews are cached by
 each app (Discord, WhatsApp, X), so a changed image can take a while to show.
