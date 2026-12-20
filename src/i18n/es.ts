@@ -22,7 +22,8 @@ export const es: Dict = {
     lead: 'Umi es una chica anime en tu escritorio. Habla contigo en voz alta, recuerda lo que te importa y abre tus apps cuando se lo pides. Funciona por completo en tu propia computadora: sin nube, sin cuenta, sin enviar nada a ningún lado.',
     join: 'Únete a la lista',
     see: 'Mira cómo funciona',
-    figure: 'Personaje anime de ejemplo para Umi',
+    figure: 'Mao, un personaje Live2D de ejemplo en lugar de Umi',
+    modelNote: 'Modelo de ejemplo: Mao, de Live2D Inc. El modelo propio de Umi se está dibujando.',
     you: 'Tú',
     tryLine:
       'Prueba una frase. Te responde en español o en inglés, según el idioma en que le hables.',
@@ -259,5 +260,7 @@ export const es: Dict = {
     madeFor: 'Hecha para una PC a la vez.',
     contact: 'hello@umi.example',
     source: 'Código en GitHub',
+    live2d:
+      'Este contenido usa datos de muestra propiedad de Live2D Inc., que tiene sus derechos de autor.',
   },
 }

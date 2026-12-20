@@ -25,4 +25,6 @@ need a gabox-api PR first.
 - [ ] **7. Launch checks.** MIT LICENSE in the Umi repo, privacy note, real prices,
       disk size and contact email, OG image.
 - [ ] **8. Real Live2D model.** A free sample model after its license is checked,
-      then Umi's commissioned model. Never Amika's.
+      then Umi's commissioned model. Never Amika's. - [x] 8a. Live2D's free sample Mao in the hero (Gabox's choice, 2026-12-20),
+      labelled as an example model, with Live2D's credit line in the footer. - [ ] 8b. Umi's demo replies in her real voice (`public/voice/`, made on Gabox's PC),
+      her mouth following the audio. - [ ] 8c. Umi's commissioned model replaces Mao.

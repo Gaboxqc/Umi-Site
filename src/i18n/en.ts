@@ -20,7 +20,8 @@ export const en = {
     lead: 'Umi is an anime girl on your desktop. She talks with you out loud, remembers what matters to you and opens your apps when you ask. She runs entirely on your own computer: no cloud, no account, nothing sent anywhere.',
     join: 'Join the waitlist',
     see: 'See how she works',
-    figure: 'Example anime character for Umi',
+    figure: 'Mao, an example Live2D character standing in for Umi',
+    modelNote: 'Example model: Mao by Live2D Inc. Umi’s own model is being drawn.',
     you: 'You',
     tryLine: 'Try a line. She answers in Spanish or English, whichever you speak.',
     tryGroup: 'Try saying',
@@ -256,5 +257,6 @@ export const en = {
     madeFor: 'Made for one PC at a time.',
     contact: 'hello@umi.example',
     source: 'Source on GitHub',
+    live2d: 'This content uses sample data owned and copyrighted by Live2D Inc.',
   },
 }
