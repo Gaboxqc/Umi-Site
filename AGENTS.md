@@ -39,6 +39,7 @@ CI runs format:check, lint, test and build on every push to main and every PR.
 - Put a key or secret in a `VITE_*` variable: those are baked into the public bundle.
 - Store data in this repo or call a database from the browser: gabox-api owns it.
 - Use Amika's, OpenAmika's or Hana's model, art, names or voice. Until Umi's own
-  Live2D model exists, the hero uses an original stand-in.
+  Live2D model exists, the hero shows Live2D Inc.'s free sample Mao, labelled as an
+  example, with Live2D's credit line (`public/live2d/README.md`).
 - Skip, disable or weaken a test or a CI step to get green.
 - Commit `.env`, `dist/` or `node_modules/`.

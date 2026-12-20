@@ -39,8 +39,12 @@ CORS adds the umi-site Vercel origin; `https://gabrielmayorga.dev` and
 - `src/lib/api.ts` -> `src/services/umi.service.ts` -> `src/hooks/useWaitlist.ts`,
   `src/hooks/useQuote.ts` (mutations). Forms show sending, sent, error and a
   "server is waking up" note after a few seconds.
-- `src/components/`: one component per page section; the hero character is an
-  inline SVG until slice 8.
+- `src/components/`: one component per page section. The hero character
+  (`HeroFigure`) is Live2D's sample model Mao until Umi's own model exists: Cubism Core
+  from `public/live2d/`, then pixi.js 6 + pixi-live2d-display 0.4 loaded lazily
+  (`src/lib/live2d.ts`). The drawn SVG stand-in shows while it loads, or if WebGL is
+  missing. Picking a demo line plays her recorded reply (`src/lib/voice.ts`,
+  `public/voice/<lang>_<line>.mp3`); the clip's loudness opens her mouth (`ParamA`).
 
 ## Env
 

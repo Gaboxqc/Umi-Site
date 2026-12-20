@@ -15,6 +15,7 @@ export function Footer() {
           {t.footer.source}
         </a>
       </span>
+      <span className='basis-full text-[13px]'>{t.footer.live2d}</span>
     </footer>
   )
 }

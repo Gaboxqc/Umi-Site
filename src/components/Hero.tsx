@@ -1,6 +1,6 @@
 import { useLang } from '@/i18n/lang'
 import { DemoChips } from './DemoChips'
-import { UmiFigure } from './UmiFigure'
+import { HeroFigure } from './HeroFigure'
 
 type Props = { picked: number; talking: boolean; onPick: (i: number) => void }
 
@@ -36,7 +36,7 @@ export function Hero({ picked, talking, onPick }: Props) {
 
       <div className='flex min-w-0 flex-[1_1_520px] flex-col gap-4'>
         <div className='border-line bg-night-deep relative aspect-[4/5] overflow-hidden sm:aspect-[5/4] rounded-[28px] border'>
-          <UmiFigure label={t.hero.figure} talking={talking} />
+          <HeroFigure label={t.hero.figure} talking={talking} />
           <div className='rain pointer-events-none absolute inset-0' aria-hidden='true' />
           <div
             aria-live='polite'
@@ -66,6 +66,7 @@ export function Hero({ picked, talking, onPick }: Props) {
             </p>
           </div>
         </div>
+        <p className='text-muted m-0 -mt-1 text-[13px]'>{t.hero.modelNote}</p>
         <p className='text-muted m-0 text-[15px]'>{t.hero.tryLine}</p>
         <DemoChips label={t.hero.tryGroup} picked={picked} onPick={onPick} />
       </div>
