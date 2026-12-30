@@ -120,6 +120,7 @@ export function Quote() {
                   {quote.isError && <p className='text-strawberry m-0'>{t.quote.error}</p>}
                 </div>
               </div>
+              <p className='text-muted m-0 text-[13px]'>{t.privacy}</p>
             </form>
           )}
         </div>

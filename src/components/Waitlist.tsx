@@ -58,6 +58,7 @@ export function Waitlist() {
                 {join.isPending && join.slow && <p className='text-muted m-0'>{t.waitlist.slow}</p>}
                 {join.isError && <p className='text-strawberry m-0'>{t.waitlist.error}</p>}
               </div>
+              <p className='text-muted m-0 text-[13px]'>{t.privacy}</p>
             </form>
           )}
         </div>
