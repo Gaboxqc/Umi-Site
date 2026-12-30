@@ -219,6 +219,8 @@ export const es: Dict = {
     slow: 'El servidor está despertando. La primera solicitud puede tardar hasta un minuto.',
     error: 'No pudimos enviar tu solicitud. Revisa tu conexión e inténtalo de nuevo.',
   },
+  privacy:
+    'Guardamos tu correo y tu solicitud en nuestro propio servidor solo para responderte. Nunca los compartimos ni los vendemos. Escríbenos y los borramos.',
   waitlist: {
     title: 'Sé de los primeros en conocerla.',
     lead: 'Umi todavía está en construcción. Déjanos tu correo y te escribiremos una sola vez, cuando esté lista para comprar. Sin boletines.',

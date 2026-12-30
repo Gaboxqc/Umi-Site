@@ -216,6 +216,8 @@ export const en = {
     slow: 'The server is waking up. The first request can take up to a minute.',
     error: "We couldn't send your request. Check your connection and try again.",
   },
+  privacy:
+    "We keep your email and request on our own server only to write back to you. We never share or sell them. Email us and we'll delete them.",
   waitlist: {
     title: 'Be first to meet her.',
     lead: "Umi is still being built. Leave your email and we'll write once, when she's ready to buy. No newsletter.",

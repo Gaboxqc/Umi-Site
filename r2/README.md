@@ -19,8 +19,8 @@ each app (Discord, WhatsApp, X), so a changed image can take a while to show.
 
 ## Regenerate the share image
 
-`r2/og.html` is its source (1200×630, the page's own fonts and stand-in
-character). In Chrome: open the file, press F12, turn on the device toolbar
+`r2/og.html` is its source (1200×630, the page's own fonts and the example
+model Mao, `r2/mao.png`, cut out of the live hero). In Chrome: open the file, press F12, turn on the device toolbar
 (Ctrl+Shift+M), set the size to 1200 × 630 and zoom 100%, then choose
 **Capture screenshot** from the toolbar's ⋮ menu. Save it over `r2/umi/og.png`
 and upload it again.
